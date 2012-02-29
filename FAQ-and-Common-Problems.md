@@ -6,7 +6,7 @@ There are a few things that can cause this:
 3. There is an error in the configuration file. You should check that the resolution set does not exceed the resolution of your device.
 
 ## How do I scroll around the map?
-Use two fingers.
+Drag with two fingers.
 
 ## How do I rotate an object?
 Tap the screen with two fingers. It's usually easier to keep one finger pressed to move the object and then tap with your second finger to rotate
