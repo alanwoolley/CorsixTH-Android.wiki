@@ -1,4 +1,4 @@
-This is a list of recent changes.
+This is a list of recent changes. For a detailed list, please see the [Commit History](https://github.com/alanwoolley/CorsixTH-Android/commits/master)
 
 ## 07/04/2012 - Version 0.2.0 
 * Update to [CorsixTH 0.0.1](http://code.google.com/p/corsix-th/wiki/AboutVersionZeroZeroOne)
