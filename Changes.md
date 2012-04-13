@@ -1,5 +1,9 @@
 This is a list of recent changes. For a detailed list, please see the [Commit History](https://github.com/alanwoolley/CorsixTH-Android/commits/master)
 
+## 13/04/2012 - Version 0.2.2
+* Improve the reliability of controls - long press should work better on tablets now.
+* Add option to keep screen on whilst playing (on by default).
+
 ## 09/04/2012 - Version 0.2.1
 * Fix bug with right mouse button getting stuck meaning you had to restart the game.
 * Enable Background music. Requires additional download - rerun the setup wizard to install.
@@ -14,4 +18,3 @@ This is a list of recent changes. For a detailed list, please see the [Commit Hi
 * Improve installation of game files. This is now much faster and doesn't crash on Android 2.2 as often.
 * Support for additional languages including Russian and Chinese.
 * Bug Fixes.
-
