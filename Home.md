@@ -8,4 +8,3 @@ Welcome to the CorsixTH-Android wiki!
 
 * [Development Blog](http://www.armedpineapple.co.uk/tag/corsixth)
 * [CorsixTH Google Code Project](http://code.google.com/p/corsix-th/)
-* [CorsixTH Forums](http://forums.corsix-th.com/)
